@@ -66,6 +66,15 @@ Elle suit NAM-001 et NAM-010 de la spécification sur le nommage.
 Une étiquette qui choisit un groupe de scénarios, comme `@party`, DEVRAIT nommer une partie du domaine.
 L’étiquette d’identification relie un scénario à son autre version linguistique et à ses résultats de test.
 
+[NOTE]
+====
+Cette note est informative.
+Un scénario peut aussi porter l’identifiant de l’exigence qu’il vérifie, comme `@CAP-201` ou `@REG-030`.
+Une telle étiquette regroupe des scénarios, donc plusieurs scénarios peuvent la partager.
+Elle garde la casse de l’identifiant d’exigence, donc elle n’est pas en kebab-case.
+À confirmer dans la prochaine version mineure : TST-027 permet l’étiquette d’identifiant d’exigence comme exception au kebab-case.
+====
+
 [[TST-028]]
 *TST-028.* Une étape DOIT employer les termes du glossaire du domaine et des modèles de données.
 Elle DOIT employer le même terme pour le même concept.
@@ -110,4 +119,5 @@ Les pages de GovStack que cette comparaison a lues ne fixent aucune règle sur l
 |Version |Date |Changement
 |0.1.0 |2026-11-08 |Première version.
 |0.1.1 |2026-11-08 |L'exigence TST-027 cite maintenant NAM-001 et NAM-010 directement.
+|0.1.2 |Non publiée |Une note sous TST-027 décrit les étiquettes qui portent un identifiant d’exigence, comme `@CAP-201`.
 |===

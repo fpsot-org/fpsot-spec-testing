@@ -65,6 +65,15 @@ This follows NAM-001 and NAM-010 of the naming specification.
 A tag that selects a group of scenarios, such as `@party`, SHOULD name a part of the domain.
 The identifying tag links a scenario to its other language version and to its test results.
 
+[NOTE]
+====
+This note is informative.
+A scenario can also carry the id of the requirement it checks, such as `@CAP-201` or `@REG-030`.
+Such a tag groups scenarios, so several scenarios can share it.
+It keeps the case of the requirement id, so it is not in kebab-case.
+To confirm in the next minor: TST-027 allows a requirement id tag as an exception to kebab-case.
+====
+
 [[TST-028]]
 *TST-028.* A step MUST use the terms of the domain glossary and of the data models.
 It MUST use the same term for the same concept.
@@ -109,4 +118,5 @@ The GovStack pages that this comparison read state no rule on test data.
 |Version |Date |Change
 |0.1.0 |2026-11-08 |First version.
 |0.1.1 |2026-11-08 |TST-027 now cites NAM-001 and NAM-010 directly.
+|0.1.2 |Unreleased |A note under TST-027 describes tags that carry a requirement id, such as `@CAP-201`.
 |===

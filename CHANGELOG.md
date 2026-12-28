@@ -10,6 +10,10 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 - The example checker's Python packages are pinned with their hashes, and the `gherkin` CI job installs them with `--require-hashes`. The specification text does not change.
 
+### Fixed
+
+- A note under TST-027 describes scenario tags that carry a requirement id, such as `@CAP-201` or `@REG-030`. Such a tag groups scenarios and keeps the case of the id. Allowing it as an exception to kebab-case is to confirm in the next minor. No rule changes.
+
 ## [0.1.1] - 2026-11-08
 
 ### Changed
