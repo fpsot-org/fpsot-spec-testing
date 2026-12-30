@@ -118,5 +118,5 @@ The GovStack pages that this comparison read state no rule on test data.
 |Version |Date |Change
 |0.1.0 |2026-11-08 |First version.
 |0.1.1 |2026-11-08 |TST-027 now cites NAM-001 and NAM-010 directly.
-|0.1.2 |Unreleased |A note under TST-027 describes tags that carry a requirement id, such as `@CAP-201`.
+|0.1.2 |2026-12-30 |A note under TST-027 describes tags that carry a requirement id, such as `@CAP-201`.
 |===

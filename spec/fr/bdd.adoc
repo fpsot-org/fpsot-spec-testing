@@ -119,5 +119,5 @@ Les pages de GovStack que cette comparaison a lues ne fixent aucune règle sur l
 |Version |Date |Changement
 |0.1.0 |2026-11-08 |Première version.
 |0.1.1 |2026-11-08 |L'exigence TST-027 cite maintenant NAM-001 et NAM-010 directement.
-|0.1.2 |Non publiée |Une note sous TST-027 décrit les étiquettes qui portent un identifiant d’exigence, comme `@CAP-201`.
+|0.1.2 |2026-12-30 |Une note sous TST-027 décrit les étiquettes qui portent un identifiant d’exigence, comme `@CAP-201`.
 |===

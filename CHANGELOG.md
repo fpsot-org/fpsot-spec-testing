@@ -6,6 +6,8 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-30
+
 ### Changed
 
 - The example checker's Python packages are pinned with their hashes, and the `gherkin` CI job installs them with `--require-hashes`. The specification text does not change.
@@ -37,5 +39,6 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 - Comparison data for twelve topics, with Canada and Québec rows.
 - How-to guide that writes a feature in English and in French and checks it.
 
-[Unreleased]: https://github.com/fpsot-org/fpsot-spec-testing/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/fpsot-org/fpsot-spec-testing/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/fpsot-org/fpsot-spec-testing/compare/v0.1.1...v0.1.2
 [0.1.0]: https://github.com/fpsot-org/fpsot-spec-testing/releases/tag/v0.1.0
